@@ -1,0 +1,41 @@
+﻿user,dimension,mu,sigma,n_used_for_params,param_source,Dimension_Pretty
+001,naturalness,3.6194029850746268,1.0133053356588384,134,formal_only,Motion Naturalness
+001,interaction,3.783582089552239,0.917182091806181,134,formal_only,Interaction Clarity
+001,spatial,4.044776119402985,1.118805810860308,134,formal_only,Spatial Plausibility & Penetration
+001,scene_fit,2.828358208955224,1.2187963196126208,134,formal_only,Scene / Prompt Relevance
+002,naturalness,3.5801526717557253,1.1653666230008102,131,formal_only,Motion Naturalness
+002,interaction,4.2748091603053435,1.0916297439751979,131,formal_only,Interaction Clarity
+002,spatial,3.9618320610687023,1.2864803760866537,131,formal_only,Spatial Plausibility & Penetration
+002,scene_fit,3.732824427480916,1.240687001765499,131,formal_only,Scene / Prompt Relevance
+003,naturalness,3.366412213740458,0.667753518431421,131,formal_only,Motion Naturalness
+003,interaction,3.450381679389313,0.6204374282814077,131,formal_only,Interaction Clarity
+003,spatial,3.282442748091603,0.8584986821074534,131,formal_only,Spatial Plausibility & Penetration
+003,scene_fit,2.8091603053435112,0.865932880151892,131,formal_only,Scene / Prompt Relevance
+004,naturalness,4.4961832061068705,0.6100187182902916,131,formal_only,Motion Naturalness
+004,interaction,4.480916030534351,0.8041034554054164,131,formal_only,Interaction Clarity
+004,spatial,4.396946564885496,0.913673813151797,131,formal_only,Spatial Plausibility & Penetration
+004,scene_fit,3.50381679389313,1.2862991816665876,131,formal_only,Scene / Prompt Relevance
+005,naturalness,3.900763358778626,1.131471795899908,131,formal_only,Motion Naturalness
+005,interaction,4.3893129770992365,1.1022012609331324,131,formal_only,Interaction Clarity
+005,spatial,3.9923664122137406,1.287023806289468,131,formal_only,Spatial Plausibility & Penetration
+005,scene_fit,3.50381679389313,1.4534719990187996,131,formal_only,Scene / Prompt Relevance
+006,naturalness,,,0,formal_only,Motion Naturalness
+006,interaction,,,0,formal_only,Interaction Clarity
+006,spatial,,,0,formal_only,Spatial Plausibility & Penetration
+006,scene_fit,,,0,formal_only,Scene / Prompt Relevance
+007,naturalness,4.5,0.6123724356957945,16,formal+consensus(007),Motion Naturalness
+007,interaction,4.25,0.9013878188659973,16,formal+consensus(007),Interaction Clarity
+007,spatial,4.5625,0.7043392293490403,16,formal+consensus(007),Spatial Plausibility & Penetration
+007,scene_fit,3.9375,1.2975337182516684,16,formal+consensus(007),Scene / Prompt Relevance
+008,naturalness,4.090909090909091,0.668042657122685,132,formal_only,Motion Naturalness
+008,interaction,4.21969696969697,0.9638495571294806,132,formal_only,Interaction Clarity
+008,spatial,3.8484848484848486,1.3170493219454988,132,formal_only,Spatial Plausibility & Penetration
+008,scene_fit,2.9318181818181817,1.129448657519434,132,formal_only,Scene / Prompt Relevance
+009,naturalness,4.21969696969697,0.6888109423007459,132,formal_only,Motion Naturalness
+009,interaction,4.378787878787879,0.7439687089206617,132,formal_only,Interaction Clarity
+009,spatial,4.371212121212121,0.8910778545578266,132,formal_only,Spatial Plausibility & Penetration
+009,scene_fit,3.265151515151515,1.1272106124952634,132,formal_only,Scene / Prompt Relevance
+010,naturalness,3.643939393939394,1.1878971473534827,132,formal_only,Motion Naturalness
+010,interaction,4.431818181818182,1.0014624292729004,132,formal_only,Interaction Clarity
+010,spatial,4.007575757575758,1.2702672835011994,132,formal_only,Spatial Plausibility & Penetration
+010,scene_fit,3.9318181818181817,1.2564571512800407,132,formal_only,Scene / Prompt Relevance

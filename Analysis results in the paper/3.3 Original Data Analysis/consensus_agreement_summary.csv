@@ -1,0 +1,5 @@
+﻿Dimension,"ICC(2,1)",Cronbach_Alpha,Mean_Rater_Corr,N_Subjects_Used,N_Raters_Used,Raters_Used
+Motion Naturalness,0.36325678496868485,0.8539156626506024,0.4238289081947685,16,9,"user_001,user_002,user_003,user_004,user_005,user_007,user_008,user_009,user_010"
+Interaction Clarity,0.3932434434731072,0.8720064252336448,0.4506974980838496,16,9,"user_001,user_002,user_003,user_004,user_005,user_007,user_008,user_009,user_010"
+Spatial Plausibility & Penetration,0.4741371501041761,0.9064424261083744,0.5429753094522216,16,9,"user_001,user_002,user_003,user_004,user_005,user_007,user_008,user_009,user_010"
+Scene / Prompt Relevance,0.3102134146341465,0.8268208266452649,0.3729675382922746,16,9,"user_001,user_002,user_003,user_004,user_005,user_007,user_008,user_009,user_010"

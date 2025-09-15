@@ -1,0 +1,9 @@
+﻿dimension,stage,std,iqr
+Motion Naturalness,Pre,0.9866771402404104,2.0
+Motion Naturalness,Post,0.9702065363826256,1.560104649944492
+Interaction Clarity,Pre,1.0063571179773565,1.0
+Interaction Clarity,Post,0.9074587452954863,1.26239672992264
+Spatial Plausibility & Penetration,Pre,1.179119731689589,2.0
+Spatial Plausibility & Penetration,Post,0.9349129383077891,1.217368667668071
+Scene / Prompt Relevance,Pre,1.281969476883671,3.0
+Scene / Prompt Relevance,Post,0.9867819687382235,1.6873786164926106
